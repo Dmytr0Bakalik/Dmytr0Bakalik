@@ -1,4 +1,4 @@
-<p align="center"><img src="banner.svg" width="100%" alt="Dmytro: AI, prompting, automation"></p>
+<p align="center"><img src="header.svg" width="100%" alt="Dmytro: AI, prompting, automation"></p>
 
 ### Projects
 
